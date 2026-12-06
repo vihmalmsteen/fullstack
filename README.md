@@ -134,4 +134,4 @@ DB_URL="sua_conexao_mongodb"
 3. Fazer chamadas com fetch ou axios
 4. Tratar estados de loading, error, success
 
-**Dica:** APIs REST são mais simples para aprendizagem. Use axios no frontend (melhor que fetch para tratamento de erros).
+**Nota:** Usar axios no frontend (melhor que fetch para tratamento de erros).
